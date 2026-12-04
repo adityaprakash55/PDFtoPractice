@@ -109,8 +109,8 @@ app.get('/mathongo', (req, res) => {
     });
 
     res.render('mathongo', {
-        title: 'Mathongo Coupons & Coupon Code 2027: Flat ₹1000 OFF (MG27WFX)',
-        description: 'Verified Mathongo coupons & coupon code 2027: MG27WFX. Get flat ₹1000 (1000 Rs) OFF on MathonGo Test Series for JEE Main, Advanced, Quizrr Pass, BITSAT & NEET.',
+        title: 'Mathongo Referral & Coupon Code 2027: Up to ₹1000 OFF (MG27WFX)',
+        description: 'Verified Mathongo referral code & coupons 2027: MG27WFX. Save up to ₹1000 (1000 Rs) OFF on Quizrr Pass (₹13,999 net), JEE Main (₹5,800 net), Advanced & NEET.',
         canonical: 'https://pdftopractice.in/mathongo',
         todayIso,
         todayDisplay,
